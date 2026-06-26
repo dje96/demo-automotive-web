@@ -1,26 +1,130 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+ * NOMAD design system — Tailwind v4 theme.
+ * Tokens derived from specs/design-tokens.json (Phase 2). Fonts wired via next/font in layout.tsx
+ * (Hanken Grotesk → --font-hanken, Space Mono → --font-space-mono).
+ */
+@theme {
+  /* Colours */
+  --color-background: #ffffff;
+  --color-surface: #f4f3ef;
+  --color-surface-alt: #ebe9e3;
+  --color-border: #e2e0da;
+
+  --color-ink: #151512;
+  --color-primary: #151512;
+  --color-secondary: #16231e;
+  --color-pine: #16231e;
+  --color-pine-alt: #1f2a24;
+  --color-dark: #16231e;
+  --color-dark-alt: #1f2a24;
+
+  --color-accent: #e4572e;
+  --color-accent-hover: #c8431f;
+  --color-highlight: #f2a33c;
+
+  --color-text-primary: #151512;
+  --color-text-secondary: #6f6e68;
+  --color-text-muted: #9a988f;
+  --color-text-inverse: #fafaf7;
+
+  --color-success: #3e7c4f;
+  --color-warning: #f2a33c;
+  --color-error: #c0402b;
+  --color-info: #2e6f8e;
+
+  /* Typography */
+  --font-heading: var(--font-hanken), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: var(--font-hanken), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-sans: var(--font-hanken), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: var(--font-space-mono), "SFMono-Regular", Menlo, monospace;
+
+  --text-display: clamp(3.5rem, 8vw, 7.5rem);
+  --text-display--line-height: 0.96;
+  --text-display--letter-spacing: -0.03em;
+  --text-display--font-weight: 600;
+
+  --text-h1: clamp(2.75rem, 5vw, 4.5rem);
+  --text-h1--line-height: 1;
+  --text-h1--letter-spacing: -0.025em;
+  --text-h1--font-weight: 600;
+
+  --text-h2: clamp(2rem, 3.5vw, 3.5rem);
+  --text-h2--line-height: 1.05;
+  --text-h2--letter-spacing: -0.02em;
+  --text-h2--font-weight: 600;
+
+  --text-h3: clamp(1.5rem, 2vw, 2.25rem);
+  --text-h3--line-height: 1.1;
+  --text-h3--letter-spacing: -0.015em;
+  --text-h3--font-weight: 600;
+
+  --text-h4: 1.5rem;
+  --text-h4--line-height: 1.2;
+  --text-h4--letter-spacing: -0.01em;
+
+  --text-h5: 1.25rem;
+  --text-h5--line-height: 1.3;
+
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.5;
+
+  --text-label: 0.75rem;
+  --text-label--line-height: 1;
+  --text-label--letter-spacing: 0.08em;
+
+  --text-nav: 0.9375rem;
+  --text-nav--line-height: 1;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 40px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(21, 21, 18, 0.06);
+  --shadow-md: 0 8px 24px rgba(21, 21, 18, 0.08);
+  --shadow-lg: 0 24px 60px rgba(21, 21, 18, 0.14);
+
+  /* Named spacing + containers */
+  --spacing-section: 7rem;
+  --container-content: 1200px;
+  --container-page: 1440px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Mono labels — small, uppercase, tracked (Rivian-style spec labels) */
+.mono-label {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.72rem;
+  color: var(--color-text-secondary);
+}
+
+::selection {
+  background: var(--color-accent);
+  color: #fff;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up {
+  animation: fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
 }

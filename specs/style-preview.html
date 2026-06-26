@@ -1,0 +1,80 @@
+<title>NOMAD — Design Tokens</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
+  :root{--ink:#151512;--pine:#16231E;--ember:#E4572E;--amber:#F2A33C;--surface:#F4F3EF;--border:#E2E0DA;--muted:#6F6E68}
+  body{font-family:'Hanken Grotesk',sans-serif;color:var(--ink);background:#fff;margin:0;line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1100px;margin:0 auto;padding:4rem 2rem}
+  .mono{font-family:'Space Mono',monospace;text-transform:uppercase;letter-spacing:.08em;font-size:.7rem;color:var(--muted)}
+  h1{font-size:clamp(3.5rem,8vw,6rem);line-height:.96;letter-spacing:-.03em;font-weight:600;margin:.2em 0}
+  .sub{font-size:1.25rem;color:var(--muted);max-width:46ch}
+  section{margin-top:4rem}
+  .swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1rem;margin-top:1.5rem}
+  .sw{border:1px solid var(--border);border-radius:12px;overflow:hidden}
+  .sw .chip{height:90px}
+  .sw .meta{padding:.6rem .75rem}
+  .sw .name{font-weight:600;font-size:.85rem}
+  .sw .hex{font-family:'Space Mono',monospace;font-size:.72rem;color:var(--muted)}
+  .type-row{border-top:1px solid var(--border);padding:1.4rem 0;display:flex;gap:2rem;align-items:baseline;flex-wrap:wrap}
+  .type-row .lbl{width:90px;flex:none}
+  .btns{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem;align-items:center}
+  .pill{border-radius:9999px;padding:.85rem 1.6rem;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer}
+  .pill.ink{background:var(--ink);color:#FAFAF7}
+  .pill.ember{background:var(--ember);color:#fff}
+  .pill.out{background:transparent;border-color:var(--ink);color:var(--ink)}
+  .pill.link{background:none;text-decoration:underline;padding:.85rem .2rem}
+  .hero{margin-top:3rem;border-radius:20px;overflow:hidden;background:linear-gradient(120deg,#16231E,#1F2A24);color:#FAFAF7;padding:4rem 2.5rem;position:relative}
+  .hero .ey{color:var(--amber)}
+  .hero h2{font-size:clamp(2.5rem,6vw,4.5rem);line-height:.98;letter-spacing:-.03em;font-weight:600;margin:.3em 0 .4em}
+  .specrow{display:flex;gap:2.5rem;margin-top:2rem;flex-wrap:wrap}
+  .specrow .v{font-size:2rem;font-weight:600;letter-spacing:-.02em}
+</style>
+<div class="wrap">
+  <div class="mono">NOMAD · Electric Adventure Vehicles · Design System</div>
+  <h1>Built for<br>the wild.</h1>
+  <p class="sub">Rugged-premium, photography-forward. Warm-neutral canvas, oversized tight display type, one decisive ember accent — Rivian DNA, original brand.</p>
+
+  <section>
+    <div class="mono">Palette</div>
+    <div class="swatches">
+      <div class="sw"><div class="chip" style="background:#151512"></div><div class="meta"><div class="name">Ink / Primary</div><div class="hex">#151512</div></div></div>
+      <div class="sw"><div class="chip" style="background:#16231E"></div><div class="meta"><div class="name">Pine / Dark</div><div class="hex">#16231E</div></div></div>
+      <div class="sw"><div class="chip" style="background:#E4572E"></div><div class="meta"><div class="name">Ember / Accent</div><div class="hex">#E4572E</div></div></div>
+      <div class="sw"><div class="chip" style="background:#F2A33C"></div><div class="meta"><div class="name">Amber / Highlight</div><div class="hex">#F2A33C</div></div></div>
+      <div class="sw"><div class="chip" style="background:#F4F3EF"></div><div class="meta"><div class="name">Surface</div><div class="hex">#F4F3EF</div></div></div>
+      <div class="sw"><div class="chip" style="background:#EBE9E3"></div><div class="meta"><div class="name">Surface Alt</div><div class="hex">#EBE9E3</div></div></div>
+      <div class="sw"><div class="chip" style="background:#E2E0DA"></div><div class="meta"><div class="name">Border</div><div class="hex">#E2E0DA</div></div></div>
+      <div class="sw"><div class="chip" style="background:#6F6E68"></div><div class="meta"><div class="name">Text muted</div><div class="hex">#6F6E68</div></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="mono">Type — Hanken Grotesk + Space Mono</div>
+    <div class="type-row"><span class="lbl mono">Display</span><span style="font-size:4rem;line-height:.96;letter-spacing:-.03em;font-weight:600">The Ridge</span></div>
+    <div class="type-row"><span class="lbl mono">H1</span><span style="font-size:2.75rem;letter-spacing:-.025em;font-weight:600">Adventure, electrified</span></div>
+    <div class="type-row"><span class="lbl mono">H3</span><span style="font-size:1.6rem;letter-spacing:-.015em;font-weight:600">410 miles of range</span></div>
+    <div class="type-row"><span class="lbl mono">Body</span><span style="font-size:1.05rem;color:var(--muted);max-width:50ch">A direct-to-consumer electric adventure vehicle, engineered to go further off the grid and back again.</span></div>
+    <div class="type-row"><span class="lbl mono">Mono label</span><span class="mono" style="font-size:.8rem">RANGE · 0–60 MPH · KWH · FROM $73,000</span></div>
+  </section>
+
+  <section>
+    <div class="mono">Buttons</div>
+    <div class="btns">
+      <button class="pill ember">Reserve The Ridge</button>
+      <button class="pill ink">Book a test drive</button>
+      <button class="pill out">Build &amp; price</button>
+      <button class="pill link">Explore the lineup</button>
+    </div>
+  </section>
+
+  <div class="hero">
+    <div class="mono ey">THE BASIN · ADVENTURE SUV</div>
+    <h2>Go anywhere.<br>Leave nothing.</h2>
+    <button class="pill ember">Reserve now</button>
+    <div class="specrow">
+      <div><div class="mono">Range</div><div class="v">390 mi</div></div>
+      <div><div class="mono">0–60</div><div class="v">3.4s</div></div>
+      <div><div class="mono">Seats</div><div class="v">7</div></div>
+      <div><div class="mono">From</div><div class="v">$78,000</div></div>
+    </div>
+  </div>
+</div>

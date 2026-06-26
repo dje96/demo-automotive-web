@@ -1,0 +1,107 @@
+{
+  "_meta": {
+    "brand": "NOMAD",
+    "referenceSite": "https://rivian.com/",
+    "extractionMethod": "Playwright computed-style + CSS custom property extraction",
+    "notes": "Faithful to Rivian's rugged-premium DNA (warm-neutral monochrome base, full-bleed photography, oversized tight display type, pill buttons, generous whitespace). Differentiated for NOMAD via an ember-orange signature accent and deep-pine dark sections instead of Rivian's yellow. Rivian's proprietary 'Adventure' typeface is substituted with Hanken Grotesk; 'Adventure Mono' with Space Mono. Type scale and tracking values are derived from Rivian's extracted CSS variables."
+  },
+  "colors": {
+    "primary": "#151512",
+    "secondary": "#16231E",
+    "accent": "#E4572E",
+    "highlight": "#F2A33C",
+    "background": "#FFFFFF",
+    "surface": "#F4F3EF",
+    "surfaceAlt": "#EBE9E3",
+    "border": "#E2E0DA",
+    "dark": "#16231E",
+    "darkAlt": "#1F2A24",
+    "text": {
+      "primary": "#151512",
+      "secondary": "#6F6E68",
+      "muted": "#9A988F",
+      "inverse": "#FAFAF7",
+      "link": "#151512"
+    },
+    "status": {
+      "success": "#3E7C4F",
+      "warning": "#F2A33C",
+      "error": "#C0402B",
+      "info": "#2E6F8E"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "heading": "'Hanken Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif",
+      "body": "'Hanken Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif",
+      "mono": "'Space Mono', 'SFMono-Regular', Menlo, monospace"
+    },
+    "fontSize": {
+      "display": "clamp(3.5rem, 8vw, 7.5rem)",
+      "h1": "clamp(2.75rem, 5vw, 4.5rem)",
+      "h2": "clamp(2rem, 3.5vw, 3.5rem)",
+      "h3": "clamp(1.5rem, 2vw, 2.25rem)",
+      "h4": "1.5rem",
+      "h5": "1.25rem",
+      "body": "1rem",
+      "bodyLg": "1.125rem",
+      "small": "0.875rem",
+      "label": "0.75rem",
+      "nav": "0.9375rem"
+    },
+    "fontWeight": {
+      "light": "300",
+      "body": "400",
+      "medium": "500",
+      "heading": "600",
+      "bold": "700"
+    },
+    "lineHeight": {
+      "display": "0.96",
+      "heading": "1.0",
+      "tight": "1.1",
+      "body": "1.5"
+    },
+    "letterSpacing": {
+      "display": "-0.03em",
+      "heading": "-0.02em",
+      "label": "0.08em",
+      "body": "-0.01em"
+    }
+  },
+  "spacing": {
+    "xs": "0.5rem",
+    "sm": "0.75rem",
+    "md": "1.25rem",
+    "lg": "2rem",
+    "xl": "3.5rem",
+    "2xl": "5rem",
+    "section": "7rem",
+    "pageMaxWidth": "1440px",
+    "contentMaxWidth": "1200px"
+  },
+  "borderRadius": {
+    "sm": "4px",
+    "md": "12px",
+    "lg": "20px",
+    "xl": "40px",
+    "full": "9999px"
+  },
+  "shadows": {
+    "sm": "0 1px 2px rgba(21, 21, 18, 0.06)",
+    "md": "0 8px 24px rgba(21, 21, 18, 0.08)",
+    "lg": "0 24px 60px rgba(21, 21, 18, 0.14)"
+  },
+  "componentPatterns": {
+    "nav": "Horizontal, sticky, transparent over hero then solid white on scroll. Wordmark left (NOMAD in heavy grotesque, tracked tight), primary nav links center-right, and a single filled pill CTA ('Reserve' / 'Demo drive') far right. Thin hairline bottom border (rgba near #E2E0DA) only when solid. Generous 56px toolbar height.",
+    "cards": "Mostly border-less and shadow-less — content sits directly on the warm surface, separated by whitespace, not boxes. Vehicle cards: full-bleed image top with no radius or a subtle 12px radius, name + price + key spec below in a tight column. Use mono labels for spec values. Avoid uniform grids of identical boxed cards.",
+    "buttons": {
+      "primary": "Filled pill (border-radius full). Dark ink background (#151512) with inverse text, OR ember accent (#E4572E) with white text for the highest-intent CTAs (Reserve, Book test drive). Weight 600, slightly tightened tracking, comfortable horizontal padding (1.25rem+), subtle hover darken.",
+      "secondary": "Outlined pill — 1px border in ink or stone, transparent background, dark text. Used on photography with a translucent white/ink backing.",
+      "text": "Underlined inline text link in ink (#151512), Rivian-style — minimal, underline persists."
+    },
+    "grid": "Asymmetric editorial layouts. Full-bleed photographic sections alternating with constrained content (1200px). Vehicle lineup uses varied image scales (one large feature + supporting). 12-col base, gap 2rem, collapsing to single column under 768px.",
+    "hero": "Full-bleed, full-viewport-height adventure photography (vehicle in landscape). Oversized display headline (clamp up to 7.5rem) overlaid bottom-left in inverse text, leading 0.96, tracking -0.03em. Optional dark gradient scrim (rgba(0,0,0,0.35)) bottom for legibility. One or two pill CTAs beneath.",
+    "footer": "Deep pine/near-black background (#16231E) with inverse text, multi-column link groups, mono microcopy for legal/region, NOMAD wordmark large. Generous vertical padding."
+  }
+}

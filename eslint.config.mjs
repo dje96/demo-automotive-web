@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Snowtype-generated tracking code — not hand-authored, don't lint.
+    "snowtype/**",
   ]),
 ]);
 

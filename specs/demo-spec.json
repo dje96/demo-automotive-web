@@ -1,0 +1,67 @@
+{
+  "demoName": "NOMAD — Electric Adventure Vehicles",
+  "appId": "demo-automotive-web",
+  "focus": {
+    "type": "industry",
+    "value": "Automotive — electric vehicle (EV) manufacturer / direct-to-consumer"
+  },
+  "story": "Real-time personalization for high-consideration EV shoppers. NOMAD is a direct-to-consumer electric adventure vehicle brand. The demo shows how Snowplow captures rich behavioral data across the research-to-purchase journey — vehicles browsed, configurations built, specs explored — and uses it to power Signals-driven personalization (recommended vehicles, tailored content, and timely test-drive nudges) that adapts as the shopper's intent grows.",
+  "brand": {
+    "name": "NOMAD",
+    "note": "Original fictional EV brand. Styled after Rivian's aesthetic (rugged, premium, adventure-forward) but must NOT use the Rivian name, logo, or trademarked model names.",
+    "tagline": "Built for the wild.",
+    "models": [
+      { "name": "The Ridge", "type": "Electric pickup truck" },
+      { "name": "The Basin", "type": "Electric adventure SUV" },
+      { "name": "The Drift", "type": "Electric crossover" }
+    ]
+  },
+  "pages": [
+    {
+      "name": "Homepage",
+      "path": "/",
+      "description": "Brand hero with full-bleed adventure imagery, featured vehicle lineup, brand story, and a personalized 'recommended for you' rail that reflects browsing behavior.",
+      "functionality": "semi-functional",
+      "features": ["Hero CTA", "Featured vehicle cards linking to detail pages", "Personalized recommendation rail", "Newsletter / reservation CTA"]
+    },
+    {
+      "name": "Vehicle detail",
+      "path": "/vehicles/[model]",
+      "description": "Single vehicle showcase with image gallery, range/performance specs, pricing, and a financing/estimate calculator. The key engagement and conversion surface.",
+      "functionality": "semi-functional",
+      "features": ["Image gallery", "Spec tabs / expandable specs", "Financing calculator", "CTAs to Build & Price and Test drive"]
+    },
+    {
+      "name": "Build & Price configurator",
+      "path": "/build/[model]",
+      "description": "Configure trim, exterior colour, wheels, interior, and add-on packages with a live-updating price summary.",
+      "functionality": "semi-functional",
+      "features": ["Step-based configurator", "Live price updates", "Option/colour selection", "Configuration summary + save/reserve CTA"]
+    },
+    {
+      "name": "Test drive booking",
+      "path": "/test-drive",
+      "description": "High-intent lead-capture flow to schedule a test drive: choose model, location, date/time, and enter contact details, ending in a confirmation.",
+      "functionality": "semi-functional",
+      "features": ["Multi-step funnel", "Model + location + date selection", "Contact form", "Confirmation screen"]
+    },
+    {
+      "name": "Dealer locator",
+      "path": "/locations",
+      "description": "Find a NOMAD experience center / service hub by location, with search and result cards.",
+      "functionality": "semi-functional",
+      "features": ["Location search/filter", "Result cards", "Contact / directions actions"]
+    }
+  ],
+  "designReference": {
+    "type": "url",
+    "value": "https://rivian.com/",
+    "notes": "Match Rivian's visual style — rugged-premium, generous whitespace, large adventure photography, restrained palette, confident sans-serif typography. Rebrand entirely as NOMAD; do not reproduce Rivian's name, wordmark, or trademarked content."
+  },
+  "imageApproach": "ai-generated",
+  "customTracking": {
+    "needed": true,
+    "areas": ["Test drive funnel", "Vehicle engagement", "Configurator interaction"]
+  },
+  "snowplowBaseline": true
+}

@@ -9,11 +9,23 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@snowplow/browser-plugin-enhanced-consent": "^4.8.2",
+    "@snowplow/browser-plugin-link-click-tracking": "^4.8.2",
+    "@snowplow/browser-plugin-media": "^4.8.2",
+    "@snowplow/browser-plugin-youtube-tracking": "^4.8.2",
+    "@snowplow/browser-tracker": "^4.8.2",
+    "@snowplow/signals-browser-plugin": "^0.2.2",
+    "@snowplow/signals-node": "^0.2.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.21.0",
     "next": "16.2.9",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "tailwind-merge": "^3.6.0"
   },
   "devDependencies": {
+    "@snowplow/snowtype": "^0.17.3",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
